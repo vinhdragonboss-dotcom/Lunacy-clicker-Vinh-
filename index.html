@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunacy Clicker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <img id="background" draggable="false" src="image/background.jpg" alt="background">
+    <p id="count">Count: 0</p>
+    <img id="cookie" draggable="false" src="image/lunacy.jpg" alt="Cookie Image">
+    <section class="shop">
+
+        <section class="shop-button">
+            <p id="clickPower">Current winrate power: 1</p>
+            <button id="clickButton">
+                <p>+1 per winrate</p>
+                <p id="clickCost" class="cost">Cost: 10</p>
+                <p class="description">Increase winrate power</p>
+            </button>
+        </section>
+
+        <section class="shop-button">
+            <p id="autoClickPower">Current auto-winrate power: 0</p>
+            <button id="autoClickButton">
+                <p>+1 auto-winrate</p>
+                <p id="autoClickCost" class="cost">Cost: 50</p>
+                <p class="description">Increase auto-winrate power</p>
+            </button>
+        </section>
+
+    </section>
+</body>
+</html>
